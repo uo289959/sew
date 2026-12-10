@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding = "UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+
+    <nombreEtapa>Almuñécar-Loja</nombreEtapa>
+    <numeroEtapa>13</numeroEtapa>
+    <longitudEtapa>192,8</longitudEtapa>
+    <fechaEtapa>4 de Septiembre de 2026</fechaEtapa>
+    <tiempoEtapa>04 h 34' 00''</tiempoEtapa>
+    <velocidadMedia>42,22</velocidadMedia>
+    <desnivel> 3404</desnivel>
+    <lugarInicio>Almuñécar</lugarInicio>
+    <lugarFinal>Loja</lugarFinal>
+    <tipoEtapa tipo="media_montaña"></tipoEtapa>
+    <referencias>
+        <referencia>https://www.marca.com/ciclismo/vuelta-espana/2026/09/04/6a99a7326c283cdca886fb55-directo.html</referencia>
+        <referencia>https://es.wikipedia.org/wiki/Almu%C3%B1%C3%A9car</referencia>
+        <referencia>https://es.wikipedia.org/wiki/Loja_(Granada)</referencia>
+    </referencias>
+    <galeriaFotos>
+        <foto archivo="imagenLoja.jpg" />
+        <foto archivo="imagenGanador.jpg" />
+        <foto archivo="imagenCaida.jpg" />
+    </galeriaFotos>
+    <galeriaVideos>
+        <video archivo="finalEtapa13.mp4" />
+    </galeriaVideos>
+    <galeriaPodcasts>
+        <podcast archivo="podcastLaVuelta.mp3" />
+    </galeriaPodcasts>
+    <coordenadasSalida>
+        <longitud valor="-3.68"></longitud>
+        <latitud valor="36.74"></latitud>
+        <altitud valor="25"></altitud>
+    </coordenadasSalida>
+   <coordenadasLlegada>
+        <longitud valor="-4.14"></longitud>
+        <latitud valor="37,3"></latitud>
+        <altitud valor="475"></altitud>
+   </coordenadasLlegada>
+   <hitosImportantes>
+    <puertoMontana categoria="primera">
+        <longitud valor="-3.5790"/>
+        <latitud valor="36.8580"/>
+        <altitud valor="770"/>
+        <distanciaDesdeSalida valor="31,2"/>
+    </puertoMontana>
+    <puertoMontana categoria="segunda">
+        <longitud valor="-3.6160"/>
+        <latitud valor="37.0060"/>
+        <altitud valor="880"/>
+        <distanciaDesdeSalida valor="83,4"/>
+    </puertoMontana>
+    <puertoMontana categoria="segunda">
+        <longitud valor="-4.1320"/>
+        <latitud valor="37.1630"/>
+        <altitud valor="1010"/>
+        <distanciaDesdeSalida valor="155,4"/>
+    </puertoMontana>
+    <sprint tipo="intermedio">
+        <longitud valor="-4.0100"/>
+        <latitud valor="37.1100"/>
+        <altitud valor="480"/>
+        <distanciaDesdeSalida valor="145,0"/>
+    </sprint>
+</hitosImportantes>
+<puntosAnonimos>
+    <puntoAnonimo nombrePunto="Salobreña">
+        <longitud valor="-3.5805"/>
+        <latitud valor="36.7480"/>
+        <altitud valor="15"/>
+        <distanciaDesdeSalida valor="5,0"/>
+    </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Guájar Faragüit">
+        <longitud valor="-3.5842"/>
+        <latitud valor="36.8416"/>
+        <altitud valor="325"/>
+        <distanciaDesdeSalida valor="23,6"/>
+    </puntoAnonimo>
+    <puntoAnonimo nombrePunto="Venta de la Cebada">
+        <longitud valor="-3.5429"/>
+        <latitud valor="36.8577"/>
+        <altitud valor="820"/>
+        <distanciaDesdeSalida valor="31,2"/>
+    </puntoAnonimo>
+    <puntoAnonimo nombrePunto="Alto del Legionario">
+        <longitud valor="-3.7254"/>
+        <latitud valor="36.9352"/>
+        <altitud valor="1347"/>
+        <distanciaDesdeSalida valor="83,4"/>
+    </puntoAnonimo>
+
+    <puntoAnonimo nombrePunto="Pantano de los Bermejales">
+        <longitud valor="-3.8896"/>
+        <latitud valor="36.9994"/>
+        <altitud valor="845"/>
+        <distanciaDesdeSalida valor="104,3"/>
+    </puntoAnonimo>
+</puntosAnonimos>
+   <clasificacionEtapa>
+    <primerClasificado>
+        <nombre>Wout Van Aert</nombre>
+    </primerClasificado>
+    <segundoClasificado>
+        <nombre>Valentin Paret-Peintre</nombre>
+        <diferencia>00' 00''</diferencia>
+    </segundoClasificado>
+    <tercerClasificado>
+        <nombre>Matthew Brennan</nombre>
+        <diferencia>00' 24''</diferencia>
+    </tercerClasificado>
+   </clasificacionEtapa>
+   <clasificacionGeneral>
+    <primerClasificado>
+        <nombre>Enric Mas</nombre>
+    </primerClasificado>
+    <segundoClasificado>
+        <nombre>Primoz Roglic</nombre>
+        <diferencia>02' 06''</diferencia>
+    </segundoClasificado>
+    <tercerClasificado>
+        <nombre>Felix Gall</nombre>
+        <diferencia>03' 53''</diferencia>
+    </tercerClasificado>
+   </clasificacionGeneral>
+   <clasificacionEquipos>
+    <primerClasificado>
+        <nombre>DECATHLON CMA CGM TEAM</nombre>
+    </primerClasificado>
+    <segundoClasificado>
+        <nombre>BAHRAIN VICTORIOUS</nombre>
+        <diferencia>01h 07' 36''</diferencia>
+    </segundoClasificado>
+    <tercerClasificado>
+        <nombre>NETCOMPANY INEOS CYCLING TEAM</nombre>
+        <diferencia>01h 11' 13''</diferencia>
+    </tercerClasificado>
+   </clasificacionEquipos>
+
+</etapa>
