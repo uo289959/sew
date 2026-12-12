@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="2.0" width="640" height="341.33" viewBox="0 0 900 480">
+  <title>Altimetría de la etapa 13: Almuñécar-Loja</title>
+  <rect x="0" y="0" width="900" height="480" fill="#ffffff" stroke-width="0" stroke="none" />
+  <text x="67" y="381.57142857142856" fill="#555555" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" text-anchor="end">200</text>
+  <text x="67" y="360.14285714285717" fill="#555555" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" text-anchor="end">400</text>
+  <text x="67" y="338.7142857142857" fill="#555555" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" text-anchor="end">600</text>
+  <text x="67" y="317.2857142857143" fill="#555555" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" text-anchor="end">800</text>
+  <text x="67" y="295.8571428571429" fill="#555555" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" text-anchor="end">1000</text>
+  <text x="67" y="274.42857142857144" fill="#555555" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" text-anchor="end">1200</text>
+  <text x="67" y="253.0" fill="#555555" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="9" font-weight="normal" text-anchor="end">1400</text>
+  <line x1="75" y1="400" x2="825" y2="400" stroke="#333333" stroke-width="1" />
+  <line x1="75.0" y1="400" x2="75.0" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="75.0" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">0</text>
+  <line x1="166.80497925311204" y1="400" x2="166.80497925311204" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="166.80497925311204" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">23.6</text>
+  <line x1="196.3692946058091" y1="400" x2="196.3692946058091" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="196.3692946058091" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">31.2</text>
+  <line x1="225.9336099585062" y1="400" x2="225.9336099585062" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="225.9336099585062" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">38.8</text>
+  <line x1="282.3392116182572" y1="400" x2="282.3392116182572" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="282.3392116182572" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">53.3</text>
+  <line x1="312.29253112033194" y1="400" x2="312.29253112033194" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="312.29253112033194" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">61</text>
+  <line x1="399.42946058091286" y1="400" x2="399.42946058091286" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="399.42946058091286" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">83.4</text>
+  <line x1="436.7738589211618" y1="400" x2="436.7738589211618" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="436.7738589211618" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">93</text>
+  <line x1="480.73132780082983" y1="400" x2="480.73132780082983" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="480.73132780082983" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">104.3</text>
+  <line x1="572.5363070539419" y1="400" x2="572.5363070539419" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="572.5363070539419" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">127.9</text>
+  <line x1="639.0560165975104" y1="400" x2="639.0560165975104" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="639.0560165975104" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">145</text>
+  <line x1="679.5124481327802" y1="400" x2="679.5124481327802" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="679.5124481327802" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">155.4</text>
+  <line x1="778.7085062240664" y1="400" x2="778.7085062240664" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="778.7085062240664" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">180.9</text>
+  <line x1="825.0" y1="400" x2="825.0" y2="405" stroke="#333333" stroke-width="1" />
+  <text x="825.0" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">192.8</text>
+  <text x="843" y="418" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="start">km</text>
+  <polygon points="75.0,397.3 89.4,397.9 94.5,389.8 166.8,368.7 196.4,312.1 225.9,324.5 241.9,340.0 248.1,341.1 262.5,333.6 282.3,315.4 312.3,319.1 399.4,255.6 436.8,302.5 480.7,309.5 572.5,325.0 625.4,325.0 639.1,321.8 679.5,289.2 778.7,348.0 802.4,346.4 825.0,349.1 825.0,400.0 75.0,400.0" fill="#e63e29" stroke="none" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="166.8,368.7 196.4,312.1 196.4,400.0 166.8,400.0" fill="#a62e1b" stroke="none" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="312.3,319.1 399.4,255.6 399.4,400.0 312.3,400.0" fill="#a62e1b" stroke="none" stroke-width="0" stroke-linejoin="round" />
+  <polygon points="639.1,321.8 679.5,289.2 679.5,400.0 639.1,400.0" fill="#a62e1b" stroke="none" stroke-width="0" stroke-linejoin="round" />
+  <line x1="75.0" y1="397.32142857142856" x2="75.0" y2="232" stroke="#777777" stroke-width="0.8" />
+  <polygon points="64.0,207.0 86.0,207.0 86.0,227.0 75.0,236.0 64.0,227.0" fill="#4cb4e2" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" />
+  <text x="75.0" y="224" fill="#ffffff" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">S</text>
+  <line x1="166.80497925311204" y1="368.7142857142857" x2="166.80497925311204" y2="236" stroke="#777777" stroke-width="0.8" />
+  <text x="179.80497925311204" y="236" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 179.80497925311204 236)">Guájar Faragüit / 292 m</text>
+  <line x1="196.3692946058091" y1="312.1428571428571" x2="196.3692946058091" y2="232" stroke="#777777" stroke-width="0.8" />
+  <polygon points="185.4,207.0 207.4,207.0 207.4,227.0 196.4,236.0 185.4,227.0" fill="#c070b0" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" />
+  <text x="196.3692946058091" y="224" fill="#ffffff" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">1</text>
+  <text x="209.3692946058091" y="200" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 209.3692946058091 200)">Venta de la Cebada / 820 m</text>
+  <line x1="225.9336099585062" y1="324.4642857142857" x2="225.9336099585062" y2="236" stroke="#777777" stroke-width="0.8" />
+  <text x="238.9336099585062" y="236" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 238.9336099585062 236)">Pinos del Valle / 705 m</text>
+  <line x1="282.3392116182572" y1="315.3571428571429" x2="282.3392116182572" y2="236" stroke="#777777" stroke-width="0.8" />
+  <text x="295.3392116182572" y="236" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 295.3392116182572 236)">Dúrcal / 790 m</text>
+  <line x1="312.29253112033194" y1="319.1071428571429" x2="312.29253112033194" y2="236" stroke="#777777" stroke-width="0.8" />
+  <text x="325.29253112033194" y="236" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 325.29253112033194 236)">Padul / 755 m</text>
+  <line x1="399.42946058091286" y1="255.57142857142858" x2="399.42946058091286" y2="232" stroke="#777777" stroke-width="0.8" />
+  <polygon points="388.4,207.0 410.4,207.0 410.4,227.0 399.4,236.0 388.4,227.0" fill="#c070b0" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" />
+  <text x="399.42946058091286" y="224" fill="#ffffff" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">3</text>
+  <text x="412.42946058091286" y="200" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 412.42946058091286 200)">Alto del Legionario / 1348 m</text>
+  <line x1="436.7738589211618" y1="302.5" x2="436.7738589211618" y2="236" stroke="#777777" stroke-width="0.8" />
+  <text x="449.7738589211618" y="236" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 449.7738589211618 236)">Jayena / 910 m</text>
+  <line x1="480.73132780082983" y1="309.4642857142857" x2="480.73132780082983" y2="236" stroke="#777777" stroke-width="0.8" />
+  <text x="493.73132780082983" y="236" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 493.73132780082983 236)">Pantano de los Bermejales / 845 m</text>
+  <line x1="572.5363070539419" y1="325.0" x2="572.5363070539419" y2="236" stroke="#777777" stroke-width="0.8" />
+  <text x="585.5363070539419" y="236" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 585.5363070539419 236)">El Turro / 700 m</text>
+  <line x1="639.0560165975104" y1="321.7857142857143" x2="639.0560165975104" y2="232" stroke="#777777" stroke-width="0.8" />
+  <polygon points="628.1,207.0 650.1,207.0 650.1,227.0 639.1,236.0 628.1,227.0" fill="#d8e04c" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" />
+  <text x="639.0560165975104" y="224" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" text-anchor="middle">SP</text>
+  <text x="652.0560165975104" y="200" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 652.0560165975104 200)">Tocón / 730 m</text>
+  <line x1="679.5124481327802" y1="289.2142857142857" x2="679.5124481327802" y2="232" stroke="#777777" stroke-width="0.8" />
+  <polygon points="668.5,207.0 690.5,207.0 690.5,227.0 679.5,236.0 668.5,227.0" fill="#c070b0" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" />
+  <text x="679.5124481327802" y="224" fill="#ffffff" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">2</text>
+  <text x="692.5124481327802" y="200" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 692.5124481327802 200)">Puerto de Granada / 1034 m</text>
+  <line x1="778.7085062240664" y1="348.0357142857143" x2="778.7085062240664" y2="236" stroke="#777777" stroke-width="0.8" />
+  <text x="791.7085062240664" y="236" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="11" font-weight="normal" text-anchor="start" transform="rotate(-90 791.7085062240664 236)">Huétor-Tájar / 485 m</text>
+  <line x1="825.0" y1="349.10714285714283" x2="825.0" y2="232" stroke="#777777" stroke-width="0.8" />
+  <polygon points="814.0,207.0 836.0,207.0 836.0,227.0 825.0,236.0 814.0,227.0" fill="#e63e29" stroke="#ffffff" stroke-width="1" stroke-linejoin="round" />
+  <text x="825.0" y="224" fill="#ffffff" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle">M</text>
+  <text x="37" y="305" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" transform="rotate(-90 37 305)">ALMUÑÉCAR / 25 m</text>
+  <text x="863" y="305" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" transform="rotate(-90 863 305)">LOJA / 475 m</text>
+  <text x="450.0" y="458" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" text-anchor="end">Desnivel positivo:</text>
+  <text x="455.0" y="458" fill="#222222" font-family="Arial Narrow, Arial, Helvetica, sans-serif" font-size="15" font-weight="normal" text-anchor="start">3.400 m</text>
+</svg>
