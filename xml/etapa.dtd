@@ -1,0 +1,57 @@
+<!ELEMENT etapa (nombreEtapa, numeroEtapa, longitudEtapa, fechaEtapa, tiempoEtapa,
+ velocidadMedia, desnivel, lugarInicio, lugarFinal, tipoEtapa, referencias,
+ galeriaFotos, galeriaVideos, galeriaPodcasts, coordenadasSalida, coordenadasLlegada,
+ hitosImportantes, puntosAnonimos, clasificacionEtapa, clasificacionGeneral, clasificacionEquipos)>
+<!ELEMENT nombreEtapa (#PCDATA)>
+<!ELEMENT numeroEtapa (#PCDATA)>
+<!ELEMENT longitudEtapa (#PCDATA)>
+<!ELEMENT fechaEtapa (#PCDATA)>
+<!ELEMENT tiempoEtapa (#PCDATA)>
+<!ELEMENT velocidadMedia (#PCDATA)>
+<!ELEMENT desnivel (#PCDATA)>
+<!ELEMENT lugarInicio (#PCDATA)>
+<!ELEMENT lugarFinal (#PCDATA)>
+<!ELEMENT tipoEtapa EMPTY>
+<!ELEMENT referencias (referencia, referencia, referencia, referencia*)>
+<!ELEMENT referencia (#PCDATA)>
+<!ELEMENT galeriaFotos (foto+)>
+<!ELEMENT foto EMPTY>
+<!ELEMENT galeriaVideos (video+)>
+<!ELEMENT video EMPTY>
+<!ELEMENT galeriaPodcasts (podcast+)>
+<!ELEMENT podcast EMPTY>
+<!ELEMENT coordenadasSalida (longitud, latitud, altitud)>
+<!ELEMENT coordenadasLlegada (longitud, latitud, altitud)>
+<!ELEMENT longitud EMPTY>
+<!ELEMENT latitud EMPTY>
+<!ELEMENT altitud EMPTY>
+<!ELEMENT hitosImportantes (puertoMontana*, sprint*)>
+<!ELEMENT puertoMontana (longitud, latitud, altitud, distanciaDesdeSalida)>
+<!ELEMENT sprint (longitud, latitud, altitud, distanciaDesdeSalida)>
+<!ELEMENT distanciaDesdeSalida EMPTY>
+<!ELEMENT puntosAnonimos (puntoAnonimo*)>
+<!ELEMENT puntoAnonimo (longitud, latitud, altitud, distanciaDesdeSalida)>
+<!ELEMENT clasificacionEtapa (primerClasificado, segundoClasificado, tercerClasificado)>
+<!ELEMENT clasificacionGeneral (primerClasificado, segundoClasificado, tercerClasificado)>
+<!ELEMENT clasificacionEquipos (primerClasificado, segundoClasificado, tercerClasificado)>
+<!ELEMENT primerClasificado (nombre)>
+<!ELEMENT segundoClasificado (nombre, diferencia)>
+<!ELEMENT tercerClasificado (nombre, diferencia)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT diferencia (#PCDATA)>
+<!ATTLIST longitudEtapa unidad CDATA #FIXED "Km">
+<!ATTLIST velocidadMedia unidad CDATA #FIXED "Km/h">
+<!ATTLIST desnivel unidad CDATA #FIXED "metros">
+<!ATTLIST tipoEtapa tipo (llana | montaña | contrarreloj_individual | 
+contrarreloj_equipos | media_montaña) #REQUIRED>
+<!ATTLIST foto archivo CDATA #REQUIRED>
+<!ATTLIST video archivo CDATA #REQUIRED>
+<!ATTLIST podcast archivo CDATA #REQUIRED>
+<!ATTLIST latitud valor CDATA #REQUIRED unidad CDATA #FIXED "grados">
+<!ATTLIST longitud valor CDATA #REQUIRED unidad CDATA #FIXED "grados">
+<!ATTLIST altitud valor CDATA #REQUIRED unidad CDATA #FIXED "metros">
+<!ATTLIST distanciaDesdeSalida valor CDATA #REQUIRED unidad CDATA #FIXED "kilometros">
+<!ATTLIST puertoMontana categoria (primera | segunda | tercera |
+ especial | bonificado) #REQUIRED>
+<!ATTLIST sprint tipo (intermedio | bonificado) #REQUIRED>
+<!ATTLIST puntoAnonimo nombrePunto CDATA #IMPLIED>

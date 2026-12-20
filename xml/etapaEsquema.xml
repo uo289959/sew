@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<etapa xmlns="http://www.uniovi.es"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.uniovi.es etapa.xsd">
+    <nombreEtapa>Almuñécar-Loja</nombreEtapa>
+    <numeroEtapa>13</numeroEtapa>
+    <longitudEtapa unidad="Km">192.8</longitudEtapa>
+    <fechaEtapa>2026-09-04</fechaEtapa>
+    <tiempoEtapa>PT4H34M00S</tiempoEtapa>
+    <velocidadMedia unidad="Km/h">42.22</velocidadMedia>
+    <desnivel unidad="metros">3404</desnivel>
+    <lugarInicio>Almuñécar</lugarInicio>
+    <lugarFinal>Loja</lugarFinal>
+    <tipoEtapa tipo="media_montaña"/>
+
+    <referencias>
+        <referencia>https://es.wikipedia.org/wiki/Almu%C3%B1%C3%A9car</referencia>
+        <referencia>https://es.wikipedia.org/wiki/Loja_(Granada)</referencia>
+        <referencia>https://www.lavuelta.es/en/heritage/stage-13/town/almunecar</referencia>
+        <referencia>https://www.lavuelta.es/en/heritage/stage-13/town/loja</referencia>
+    </referencias>
+
+    <galeriaFotos>
+        <foto archivo="multimedia/imagenLoja.jpg"/>
+        <foto archivo="multimedia/imagenGanador.jpg"/>
+        <foto archivo="multimedia/imagenCaida.jpg"/>
+    </galeriaFotos>
+
+    <galeriaVideos>
+        <video archivo="multimedia/finalEtapa13.mp4"/>
+    </galeriaVideos>
+
+    <galeriaPodcasts>
+        <podcast archivo="multimedia/podcastLaVuelta.mp3"/>
+    </galeriaPodcasts>
+
+    <coordenadasSalida>
+        <longitud valor="-3.6375" unidad="grados"/>
+        <latitud valor="36.744" unidad="grados"/>
+        <altitud valor="119" unidad="metros"/>
+    </coordenadasSalida>
+
+    <coordenadasLlegada>
+        <longitud valor="-4.1519" unidad="grados"/>
+        <latitud valor="37.1661" unidad="grados"/>
+        <altitud valor="500" unidad="metros"/>
+    </coordenadasLlegada>
+
+    <hitosImportantes>
+        <!-- Venta de la Cebada -->
+        <puertoMontana categoria="primera">
+            <longitud valor="-3.5385" unidad="grados"/>
+            <latitud valor="36.872" unidad="grados"/>
+            <altitud valor="820" unidad="metros"/>
+            <distanciaDesdeSalida valor="31.2" unidad="kilometros"/>
+        </puertoMontana>
+        <!-- Alto del Legionario -->
+        <puertoMontana categoria="segunda">
+            <longitud valor="-3.7254" unidad="grados"/>
+            <latitud valor="36.9352" unidad="grados"/>
+            <altitud valor="1348" unidad="metros"/>
+            <distanciaDesdeSalida valor="83.4" unidad="kilometros"/>
+        </puertoMontana>
+        <!-- Puerto de Granada -->
+        <puertoMontana categoria="segunda">
+            <longitud valor="-3.996" unidad="grados"/>
+            <latitud valor="37.294" unidad="grados"/>
+            <altitud valor="1034" unidad="metros"/>
+            <distanciaDesdeSalida valor="155.4" unidad="kilometros"/>
+        </puertoMontana>
+        <!-- Tocón -->
+        <sprint tipo="intermedio">
+            <longitud valor="-3.9661" unidad="grados"/>
+            <latitud valor="37.2375" unidad="grados"/>
+            <altitud valor="559" unidad="metros"/>
+            <distanciaDesdeSalida valor="145.0" unidad="kilometros"/>
+        </sprint>
+    </hitosImportantes>
+
+    <puntosAnonimos>
+        <puntoAnonimo nombrePunto="Caleta-La-Guardia">
+            <longitud valor="-3.6017" unidad="grados"/>
+            <latitud valor="36.7458" unidad="grados"/>
+            <altitud valor="20" unidad="metros"/>
+            <distanciaDesdeSalida valor="3.7" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Salobreña">
+            <longitud valor="-3.5869" unidad="grados"/>
+            <latitud valor="36.7467" unidad="grados"/>
+            <altitud valor="24" unidad="metros"/>
+            <distanciaDesdeSalida valor="5.0" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Guájar Faragüit">
+            <longitud valor="-3.5852" unidad="grados"/>
+            <latitud valor="36.8412" unidad="grados"/>
+            <altitud valor="323" unidad="metros"/>
+            <distanciaDesdeSalida valor="23.6" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Venta de la Cebada">
+            <longitud valor="-3.5385" unidad="grados"/>
+            <latitud valor="36.872" unidad="grados"/>
+            <altitud valor="820" unidad="metros"/>
+            <distanciaDesdeSalida valor="31.2" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Pinos del Valle">
+            <longitud valor="-3.5581" unidad="grados"/>
+            <latitud valor="36.91" unidad="grados"/>
+            <altitud valor="710" unidad="metros"/>
+            <distanciaDesdeSalida valor="38.8" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Restábal">
+            <longitud valor="-3.5809" unidad="grados"/>
+            <latitud valor="36.9288" unidad="grados"/>
+            <altitud valor="538" unidad="metros"/>
+            <distanciaDesdeSalida valor="42.9" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Melegís">
+            <longitud valor="-3.5719" unidad="grados"/>
+            <latitud valor="36.9353" unidad="grados"/>
+            <altitud valor="553" unidad="metros"/>
+            <distanciaDesdeSalida valor="44.5" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Lecrín">
+            <longitud valor="-3.5511" unidad="grados"/>
+            <latitud valor="36.9477" unidad="grados"/>
+            <altitud valor="701" unidad="metros"/>
+            <distanciaDesdeSalida valor="48.2" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Dúrcal">
+            <longitud valor="-3.5659" unidad="grados"/>
+            <latitud valor="36.9877" unidad="grados"/>
+            <altitud valor="787" unidad="metros"/>
+            <distanciaDesdeSalida valor="53.3" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Marchena">
+            <longitud valor="-3.5826" unidad="grados"/>
+            <latitud valor="37.0054" unidad="grados"/>
+            <altitud valor="781" unidad="metros"/>
+            <distanciaDesdeSalida valor="57.0" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Padul">
+            <longitud valor="-3.6244" unidad="grados"/>
+            <latitud valor="37.0242" unidad="grados"/>
+            <altitud valor="749" unidad="metros"/>
+            <distanciaDesdeSalida valor="61.0" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Alto del Legionario">
+            <longitud valor="-3.7254" unidad="grados"/>
+            <latitud valor="36.9352" unidad="grados"/>
+            <altitud valor="1348" unidad="metros"/>
+            <distanciaDesdeSalida valor="83.4" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Jayena">
+            <longitud valor="-3.8228" unidad="grados"/>
+            <latitud valor="36.9489" unidad="grados"/>
+            <altitud valor="912" unidad="metros"/>
+            <distanciaDesdeSalida valor="93.0" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Pantano de los Bermejales">
+            <longitud valor="-3.8896" unidad="grados"/>
+            <latitud valor="36.9994" unidad="grados"/>
+            <altitud valor="845" unidad="metros"/>
+            <distanciaDesdeSalida valor="104.3" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="El Turro">
+            <longitud valor="-3.9419" unidad="grados"/>
+            <latitud valor="37.1336" unidad="grados"/>
+            <altitud valor="670" unidad="metros"/>
+            <distanciaDesdeSalida valor="127.9" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Loreto">
+            <longitud valor="-3.9569" unidad="grados"/>
+            <latitud valor="37.1864" unidad="grados"/>
+            <altitud valor="568" unidad="metros"/>
+            <distanciaDesdeSalida valor="136.0" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Brácana">
+            <longitud valor="-3.9447" unidad="grados"/>
+            <latitud valor="37.2267" unidad="grados"/>
+            <altitud valor="570" unidad="metros"/>
+            <distanciaDesdeSalida valor="141.5" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Tocón">
+            <longitud valor="-3.9661" unidad="grados"/>
+            <latitud valor="37.2375" unidad="grados"/>
+            <altitud valor="559" unidad="metros"/>
+            <distanciaDesdeSalida valor="145.0" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Puerto de Granada">
+            <longitud valor="-3.996" unidad="grados"/>
+            <latitud valor="37.294" unidad="grados"/>
+            <altitud valor="1034" unidad="metros"/>
+            <distanciaDesdeSalida valor="155.4" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Montefrío">
+            <longitud valor="-4.0111" unidad="grados"/>
+            <latitud valor="37.3211" unidad="grados"/>
+            <altitud valor="864" unidad="metros"/>
+            <distanciaDesdeSalida valor="159.5" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="La Fábrica">
+            <longitud valor="-4.0711" unidad="grados"/>
+            <latitud valor="37.219" unidad="grados"/>
+            <altitud valor="500" unidad="metros"/>
+            <distanciaDesdeSalida valor="178.3" unidad="kilometros"/>
+        </puntoAnonimo>
+        <puntoAnonimo nombrePunto="Huétor Tájar">
+            <longitud valor="-4.0469" unidad="grados"/>
+            <latitud valor="37.1965" unidad="grados"/>
+            <altitud valor="484" unidad="metros"/>
+            <distanciaDesdeSalida valor="180.9" unidad="kilometros"/>
+        </puntoAnonimo>
+    </puntosAnonimos>
+
+    <clasificacionEtapa>
+        <primerClasificado>
+            <nombre>Wout Van Aert</nombre>
+        </primerClasificado>
+        <segundoClasificado>
+            <nombre>Valentin Paret-Peintre</nombre>
+            <diferencia>PT0S</diferencia>
+        </segundoClasificado>
+        <tercerClasificado>
+            <nombre>Matthew Brennan</nombre>
+            <diferencia>PT24S</diferencia>
+        </tercerClasificado>
+    </clasificacionEtapa>
+
+    <clasificacionGeneral>
+        <primerClasificado>
+            <nombre>Enric Mas</nombre>
+        </primerClasificado>
+        <segundoClasificado>
+            <nombre>Primoz Roglic</nombre>
+            <diferencia>PT2M6S</diferencia>
+        </segundoClasificado>
+        <tercerClasificado>
+            <nombre>Felix Gall</nombre>
+            <diferencia>PT3M53S</diferencia>
+        </tercerClasificado>
+    </clasificacionGeneral>
+
+    <clasificacionEquipos>
+        <primerClasificado>
+            <nombre>DECATHLON CMA CGM TEAM</nombre>
+        </primerClasificado>
+        <segundoClasificado>
+            <nombre>BAHRAIN VICTORIOUS</nombre>
+            <diferencia>PT1H7M36S</diferencia>
+        </segundoClasificado>
+        <tercerClasificado>
+            <nombre>NETCOMPANY INEOS CYCLING TEAM</nombre>
+            <diferencia>PT1H11M13S</diferencia>
+        </tercerClasificado>
+    </clasificacionEquipos>
+</etapa>

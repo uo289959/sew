@@ -1,0 +1,148 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026: Ciclista</title>
+     <link rel="icon" href="multimedia/favicon.ico" type="image/x-icon" />
+
+    <meta name="author" content="Joaquín Alfaro López" />
+    <meta name="description" content="Documento ciclista.html del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ciclista.html  -->
+    <header>
+        <h1><a href="index.html">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+         <nav>
+            <a href="index.html" title="Página de inicio con noticias de La Vuelta 2026">Inicio</a>
+            <a href="ciclista.html" aria-current="page" title="Información sobre el ciclista César Macías Estrada">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo Burgos-Burpellet-BH">Equipo</a>
+            <a href="etapa.html" title="Información de la etapa Almuñécar-Loja">Etapa</a>
+            <a href="meteorologia.html" title="Tiempo meteorológico en el lugar de salida de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de la carrera">Clasificaciones</a>
+            <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el uso de la aplicación">Ayuda</a>
+        
+        </nav>
+    </header> 
+
+        <!-- Herramientas -->
+    <div>
+    <search aria-label="Buscador">
+    <label for="busqueda"><img src="multimedia/buscador.png" width="16" height="16" alt="icono lupa" /></label>
+    <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+    </search>
+    <a href="php/admin.php" title="Acceso a la administración de LaVuelta2026">
+    <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+
+    <nav aria-label="migas">
+    <ol>
+        <li><a href="index.html">Inicio</a></li>
+        <li>|</li>
+        <li>Ciclista</li>
+    </ol>
+    </nav>
+
+    <main>
+    <h2>César Macías Estrada</h2>
+    <section>
+       <h3>Datos personales</h3>
+       <ul>
+        <li>César Macías Estrada</li>
+        <li>17/09/2003</li>
+        <li>México</li>
+        <li>Burgos-Burpellet-BH</li>
+        <li>Dorsal 198</li>
+      </ul>
+      <picture>
+        <source media="(max-width: 768px)"
+              srcset="multimedia/ImagenCiclistaMovil.png" width="120" height="181" />
+        <source media="(max-width: 1024px)"
+              srcset="multimedia/ImagenCiclistaTablet.png" width="200" height="303" />
+        <img src="multimedia/ImagenCiclista.png" width="300" height="455" alt="Imagen de César Macías Estrada" />
+      </picture>
+    </section>
+    <section>
+        <h3>Datos equipos</h3>
+        <ol>
+            <li>Burgos-Burpellet-BH</li>
+            <li>Petrolike</li>
+            <li>EvoPro Racing</li>
+            <li>Start Junior Team by Java</li>
+        </ol>
+    </section>
+  
+    <section>
+        <h3>Temporada 2025</h3>
+        <table>
+            <caption>Datos de la temporada 2025</caption>
+            <thead>
+                <tr>
+                    <th id="carrera" scope="col">Carrera</th>
+                    <th id="resultado" scope="col">Resultado</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th id="c1" scope="row">Tour de l'Avenir. Cuarta etapa</th>
+                    <td headers="resultado c1">2º</td>
+                </tr>
+                <tr>
+                    <th id="c2" scope="row">Tour de l'Avenir</th>
+                    <td headers="resultado c2">3º</td>
+                </tr>
+                <tr>
+                    <th id="c3" scope="row">La Ruta Histórica. Quinta etapa</th>
+                    <td headers="resultado c3">4º</td>
+                </tr>
+                <tr>
+                    <th id="c4" scope="row">Vuelta a Andalucía. Tercera etapa</th>
+                    <td headers="resultado c4">6º</td>
+                </tr>
+                <tr>
+                    <th id="c5" scope="row">La Ruta Histórica. Primera etapa</th>
+                    <td headers="resultado c5">7º</td>
+                </tr>
+                <tr>
+                    <th id="c6" scope="row">Tour de Malopolska</th>
+                    <td headers="resultado c6">8º</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h3>Multimedia</h3>
+          <p>Equipo <a href="https://www.lavuelta.es/es/equipo/BBH/burgos-burpellet-bh">BURGOS-BURPELLET-BH</a> en la Vuelta Ciclista a España 2026</p>  
+
+    <video controls width="320" height="180" poster="multimedia/ImagenPoster.png">
+        <source src="multimedia/VideoPresentacion.webm" type="video/webm" />
+        <source src="multimedia/VideoPresentacion.mp4" type="video/mp4" />
+    </video>
+    <audio controls>
+        <source src="multimedia/AudioEquipo.mp3" type="audio/mpeg" />
+        <source src="multimedia/AudioEquipo.wav" type="audio/wav" />
+    </audio>
+        </section>
+    </main>
+    <footer>
+        <p>Joaquín Alfaro López</p>
+        <address>
+            <a href="mailto:UO289959@uniovi.es">UO289959@uniovi.es
+            </a>
+        </address>
+ </footer>
+</body>
+</html>

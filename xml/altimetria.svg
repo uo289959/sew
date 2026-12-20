@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="2.0" width="640" height="352">
+  <rect x="0" y="0" width="640" height="352" fill="white" stroke-width="0" stroke="white" />
+  <text x="34.5" y="281.07142857142856" font-family="Arial" font-size="7" style="fill: #555555;">200</text>
+  <text x="34.5" y="264.64285714285717" font-family="Arial" font-size="7" style="fill: #555555;">400</text>
+  <text x="34.5" y="248.21428571428572" font-family="Arial" font-size="7" style="fill: #555555;">600</text>
+  <text x="34.5" y="231.78571428571428" font-family="Arial" font-size="7" style="fill: #555555;">800</text>
+  <text x="31.0" y="215.35714285714286" font-family="Arial" font-size="7" style="fill: #555555;">1000</text>
+  <text x="31.0" y="198.92857142857144" font-family="Arial" font-size="7" style="fill: #555555;">1200</text>
+  <text x="31.0" y="182.5" font-family="Arial" font-size="7" style="fill: #555555;">1400</text>
+  <line x1="50" y1="295" x2="590" y2="295" stroke="#333333" stroke-width="1" />
+  <line x1="50.0" y1="295" x2="50.0" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="50.0" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">0</text>
+  <line x1="64.00414937759336" y1="295" x2="64.00414937759336" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="64.00414937759336" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">5</text>
+  <line x1="116.09958506224066" y1="295" x2="116.09958506224066" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="116.09958506224066" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">23.6</text>
+  <line x1="137.38589211618256" y1="295" x2="137.38589211618256" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="137.38589211618256" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">31.2</text>
+  <line x1="158.6721991701245" y1="295" x2="158.6721991701245" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="158.6721991701245" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">38.8</text>
+  <line x1="170.15560165975103" y1="295" x2="170.15560165975103" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="170.15560165975103" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">42.9</text>
+  <line x1="185.0" y1="295" x2="185.0" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="185.0" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">48.2</text>
+  <line x1="199.28423236514521" y1="295" x2="199.28423236514521" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="199.28423236514521" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">53.3</text>
+  <line x1="220.850622406639" y1="295" x2="220.850622406639" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="220.850622406639" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">61</text>
+  <line x1="283.5892116182573" y1="295" x2="283.5892116182573" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="283.5892116182573" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">83.4</text>
+  <line x1="310.47717842323647" y1="295" x2="310.47717842323647" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="310.47717842323647" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">93</text>
+  <line x1="342.1265560165975" y1="295" x2="342.1265560165975" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="342.1265560165975" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">104.3</text>
+  <line x1="408.22614107883817" y1="295" x2="408.22614107883817" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="408.22614107883817" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">127.9</text>
+  <line x1="430.9128630705394" y1="295" x2="430.9128630705394" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="430.9128630705394" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">136</text>
+  <line x1="456.12033195020746" y1="295" x2="456.12033195020746" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="456.12033195020746" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">145</text>
+  <line x1="485.24896265560164" y1="295" x2="485.24896265560164" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="485.24896265560164" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">155.4</text>
+  <line x1="496.7323651452282" y1="295" x2="496.7323651452282" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="496.7323651452282" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">159.5</text>
+  <line x1="549.3879668049792" y1="295" x2="549.3879668049792" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="549.3879668049792" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">178.3</text>
+  <line x1="590.0" y1="295" x2="590.0" y2="299" stroke="#333333" stroke-width="1" />
+  <text x="590.0" y="301" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">192.8</text>
+  <text x="596" y="307" font-family="Arial" font-size="8" style="fill: #222222; font-weight: bold;">km</text>
+  <polyline points="50.0,285.2 60.4,293.4 64.0,293.0 116.1,268.5 137.4,227.6 158.7,236.7 170.2,250.8 174.6,249.6 185.0,237.4 199.3,230.4 209.6,230.8 220.9,233.5 283.6,184.3 310.5,220.1 342.1,225.6 408.2,240.0 430.9,248.3 446.3,248.2 456.1,249.1 485.2,210.1 496.7,224.0 549.4,253.9 556.7,255.2 590.0,253.9 590.0,295 50.0,295 50.0,285.2" stroke="#e63e29" stroke-width="1" fill="#e63e29" />
+  <polyline points="116.1,268.5 137.4,227.6 137.4,295 116.1,295 116.1,268.5" stroke="#a62e1b" stroke-width="1" fill="#a62e1b" />
+  <polyline points="220.9,233.5 283.6,184.3 283.6,295 220.9,295 220.9,233.5" stroke="#a62e1b" stroke-width="1" fill="#a62e1b" />
+  <polyline points="456.1,249.1 485.2,210.1 485.2,295 456.1,295 456.1,249.1" stroke="#a62e1b" stroke-width="1" fill="#a62e1b" />
+  <line x1="50.0" y1="285.225" x2="50.0" y2="12" stroke="#777777" stroke-width="0.6" />
+  <circle cx="50.0" cy="162" r="8" fill="#4cb4e2" />
+  <text x="47.75" y="165.3" font-family="Arial" font-size="9" style="fill: white; font-weight: bold;">S</text>
+  <line x1="64.00414937759336" y1="293.0285714285714" x2="64.00414937759336" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="70.00414937759336" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Salobreña / 24 m</text>
+  <line x1="116.09958506224066" y1="268.46785714285716" x2="116.09958506224066" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="122.09958506224066" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Guájar Faragüit / 323 m</text>
+  <line x1="137.38589211618256" y1="227.64285714285714" x2="137.38589211618256" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="143.38589211618256" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Venta de la Cebada / 820 m</text>
+  <circle cx="137.38589211618256" cy="162" r="8" fill="#c070b0" />
+  <text x="135.13589211618256" y="165.3" font-family="Arial" font-size="9" style="fill: white; font-weight: bold;">1</text>
+  <line x1="158.6721991701245" y1="236.67857142857144" x2="158.6721991701245" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="164.6721991701245" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Pinos del Valle / 710 m</text>
+  <line x1="170.15560165975103" y1="250.80714285714285" x2="170.15560165975103" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="176.15560165975103" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Restábal / 538 m</text>
+  <line x1="185.0" y1="237.41785714285714" x2="185.0" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="191.0" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Lecrín / 701 m</text>
+  <line x1="199.28423236514521" y1="230.35357142857143" x2="199.28423236514521" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="205.28423236514521" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Dúrcal / 787 m</text>
+  <line x1="220.850622406639" y1="233.475" x2="220.850622406639" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="226.850622406639" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Padul / 749 m</text>
+  <line x1="283.5892116182573" y1="184.27142857142857" x2="283.5892116182573" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="289.5892116182573" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Alto del Legionario / 1348 m</text>
+  <circle cx="283.5892116182573" cy="162" r="8" fill="#c070b0" />
+  <text x="281.3392116182573" y="165.3" font-family="Arial" font-size="9" style="fill: white; font-weight: bold;">2</text>
+  <line x1="310.47717842323647" y1="220.0857142857143" x2="310.47717842323647" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="316.47717842323647" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Jayena / 912 m</text>
+  <line x1="342.1265560165975" y1="225.58928571428572" x2="342.1265560165975" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="348.1265560165975" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Pantano de los Bermejales / 845 m</text>
+  <line x1="408.22614107883817" y1="239.96428571428572" x2="408.22614107883817" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="414.22614107883817" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">El Turro / 670 m</text>
+  <line x1="430.9128630705394" y1="248.34285714285716" x2="430.9128630705394" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="436.9128630705394" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Loreto / 568 m</text>
+  <line x1="456.12033195020746" y1="249.08214285714286" x2="456.12033195020746" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="462.12033195020746" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Tocón / 559 m</text>
+  <circle cx="456.12033195020746" cy="162" r="8" fill="#d8e04c" />
+  <text x="451.62033195020746" y="165.3" font-family="Arial" font-size="9" style="fill: #222222; font-weight: bold;">SP</text>
+  <line x1="485.24896265560164" y1="210.06428571428572" x2="485.24896265560164" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="491.24896265560164" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Puerto de Granada / 1034 m</text>
+  <circle cx="485.24896265560164" cy="162" r="8" fill="#c070b0" />
+  <text x="482.99896265560164" y="165.3" font-family="Arial" font-size="9" style="fill: white; font-weight: bold;">2</text>
+  <line x1="496.7323651452282" y1="224.02857142857144" x2="496.7323651452282" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="502.7323651452282" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">Montefrío / 864 m</text>
+  <line x1="549.3879668049792" y1="253.92857142857144" x2="549.3879668049792" y2="12" stroke="#777777" stroke-width="0.6" />
+  <text x="555.3879668049792" y="12" font-family="Arial" font-size="8" style="fill: #222222; writing-mode: tb; glyph-orientation-vertical: 0;">La Fábrica / 500 m</text>
+  <line x1="590.0" y1="253.92857142857144" x2="590.0" y2="12" stroke="#777777" stroke-width="0.6" />
+  <circle cx="590.0" cy="162" r="8" fill="#e63e29" />
+  <text x="587.75" y="165.3" font-family="Arial" font-size="9" style="fill: white; font-weight: bold;">M</text>
+  <text x="20" y="145" font-family="Arial" font-size="11" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">ALMUÑÉCAR / 119 m</text>
+  <text x="620" y="145" font-family="Arial" font-size="11" style="fill: #222222; font-weight: bold; writing-mode: tb; glyph-orientation-vertical: 0;">LOJA / 500 m</text>
+  <text x="249.25" y="342" font-family="Arial" font-size="11" style="fill: #222222; font-weight: bold;">Desnivel positivo:</text>
+  <text x="352.25" y="342" font-family="Arial" font-size="11" style="fill: #222222;">3.404 m</text>
+</svg>
